@@ -1,6 +1,6 @@
 #задание 1 очистка и регистр
 text= " салам оксана " .strip() #cтрип убирает пробелы по краям
-print(text) #обычный
+print(text) 
 print(text.upper()) #капсом 
 print(text.lower()) #маленькими
 
@@ -21,7 +21,7 @@ print("|".join(parts)) #джоин склеивает через определ�
 prices = {"тирекс": 80, "арбуз": 120}
 prices["банан"] = 150 #ключа нет поэтому добавится
 prices["тирекс"] = 90 #ключ есть поэтому обновится
-del prices["арбуз"] #удаляет
+del prices["арбуз"] #delete
 print(prices)
 print(len(prices)) #число пар
 
